@@ -48,7 +48,7 @@ node script.js
 
 ### Screenshot Code
 
-![Partie C Code](./screenshots/c.png
+![Partie C Code](./screenshots/c.png)
 ### Screenshot Résultat 1
 
 ![Partie C Résultat 1](./screenshots/resc.png)
